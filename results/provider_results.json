@@ -1,0 +1,316 @@
+{
+  "cases": 8,
+  "providers": [
+    {
+      "summary": {
+        "provider": "fallback",
+        "successful_queries": 8,
+        "total_queries": 8,
+        "accuracy": 0.9062,
+        "precision": 0.3947,
+        "recall": 0.9062,
+        "f1": 0.5053,
+        "average_latency_ms": 0.17
+      },
+      "results": [
+        {
+          "question": "How many days do I have to return a product?",
+          "reference": "30 days",
+          "answer": "# Northstar Electronics Knowledge Base ## Returns Northstar Electronics accepts returns within 30 days of delivery.",
+          "latency_ms": 0.3,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333
+        },
+        {
+          "question": "What is the cost of standard shipping?",
+          "reference": "$6",
+          "answer": "## Shipping Standard shipping costs $6 and takes 3 to 5 business days.",
+          "latency_ms": 0.15,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.1111,
+          "recall": 1.0,
+          "f1": 0.2
+        },
+        {
+          "question": "How long does express shipping take?",
+          "reference": "1 to 2 business days",
+          "answer": "Express shipping costs $12 and takes 1 to 2 business days.",
+          "latency_ms": 0.19,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.4444,
+          "recall": 1.0,
+          "f1": 0.6154
+        },
+        {
+          "question": "How long is the laptop warranty?",
+          "reference": "12 months",
+          "answer": "## Warranty Phones and laptops have a 12-month limited warranty.",
+          "latency_ms": 0.14,
+          "status": "success",
+          "accuracy": 0.5,
+          "precision": 0.1667,
+          "recall": 0.5,
+          "f1": 0.25
+        },
+        {
+          "question": "How do I reset a forgotten password?",
+          "reference": "Use Forgot Password on the sign-in page",
+          "answer": "If a customer forgets a password, use Forgot Password on the sign-in page.",
+          "latency_ms": 0.09,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.7143,
+          "recall": 1.0,
+          "f1": 0.8333
+        },
+        {
+          "question": "How much does Northstar Care Plus cost?",
+          "reference": "$9.99 per month",
+          "answer": "## Subscription Northstar Care Plus costs $9.99 per month and includes priority support, annual device cleaning, and two accidental-damage replacements per year.",
+          "latency_ms": 0.18,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "f1": 0.3333
+        },
+        {
+          "question": "What should I do if my phone will not power on?",
+          "reference": "Charge it for 30 minutes and hold the power button for 10 seconds",
+          "answer": "## Troubleshooting If a phone does not power on, charge it for at least 30 minutes, then hold the power button for 10 seconds.",
+          "latency_ms": 0.13,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.5714,
+          "recall": 1.0,
+          "f1": 0.7273
+        },
+        {
+          "question": "Can I cancel Northstar Care Plus before the end of a billing period?",
+          "reference": "Yes, but the service remains active until the end of the period",
+          "answer": "The service remains active until the end of the current billing period.",
+          "latency_ms": 0.2,
+          "status": "success",
+          "accuracy": 0.75,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        }
+      ],
+      "errors": []
+    },
+    {
+      "summary": {
+        "provider": "ollama",
+        "successful_queries": 8,
+        "total_queries": 8,
+        "accuracy": 0.8125,
+        "precision": 0.2297,
+        "recall": 0.8125,
+        "f1": 0.3352,
+        "average_latency_ms": 3018.25
+      },
+      "results": [
+        {
+          "question": "How many days do I have to return a product?",
+          "reference": "30 days",
+          "answer": "To determine the number of days you have to return a product, let's analyze the information provided:\n\n1. Products must be returned within 30 days of delivery.\n2. Products must be unused, in their original packaging, and include the receipt or order number.\n3. Opened software and downloadable content cannot be returned unless the item is defective.\n4. To start a return, sign in to your account, open Orders, select the order, and choose Request a Return.\n5. A prepaid return label is issued when the return is eligible.\n6. Refunds are usually processed within 5 to 7 business days after inspection.\n7. Shipping costs are $6 and take 3 to 5 business days.\n8. Free standard shipping is available for orders of $75 or more.\n9. Express shipping costs $12 and take 1 to 2 business days.\n10. Orders placed before 2 PM local time are processed on the same business day.\n11. Orders placed after 2 PM or during weekends are processed on the next business day.\n\nBased on these points, we can conclude that to return a product, you have to return it within 30 days of delivery.",
+          "latency_ms": 4067.48,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.0217,
+          "recall": 1.0,
+          "f1": 0.0426
+        },
+        {
+          "question": "What is the cost of standard shipping?",
+          "reference": "$6",
+          "answer": "The cost of standard shipping is $6.",
+          "latency_ms": 2630.23,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4
+        },
+        {
+          "question": "How long does express shipping take?",
+          "reference": "1 to 2 business days",
+          "answer": "Express shipping costs $12 and takes 1 to 2 business days.",
+          "latency_ms": 2718.44,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.4444,
+          "recall": 1.0,
+          "f1": 0.6154
+        },
+        {
+          "question": "How long is the laptop warranty?",
+          "reference": "12 months",
+          "answer": "The laptop warranty is 6 months.",
+          "latency_ms": 2455.22,
+          "status": "success",
+          "accuracy": 0.5,
+          "precision": 0.25,
+          "recall": 0.5,
+          "f1": 0.3333
+        },
+        {
+          "question": "How do I reset a forgotten password?",
+          "reference": "Use Forgot Password on the sign-in page",
+          "answer": "To reset a forgotten password, you can use the following steps:\n\n1. Go to the sign-in page of Northstar.\n2. Click on the \"Forgot Password\" option.\n3. Enter your email address and password.\n4. If you have forgotten the password, you can use the email address and password to reset it.",
+          "latency_ms": 2952.88,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.2174,
+          "recall": 1.0,
+          "f1": 0.3571
+        },
+        {
+          "question": "How much does Northstar Care Plus cost?",
+          "reference": "$9.99 per month",
+          "answer": "Northstar Care Plus costs $9.99 per month.",
+          "latency_ms": 2783.04,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667
+        },
+        {
+          "question": "What should I do if my phone will not power on?",
+          "reference": "Charge it for 30 minutes and hold the power button for 10 seconds",
+          "answer": "If your phone will not power on, you can try the following steps:\n\n1. Check the power button: Make sure the power button is working. If it's not, try holding the power button for 10 seconds.\n2. Charge the phone: If the phone is not charging, try charging it for at least 30 minutes.\n3. Hold the power button: If the phone still doesn't power on, try holding the power button for 10 seconds.\n4. Try another cable or adapter: If the phone still doesn't power on, try using another cable or adapter.\n5. Try a different phone: If the phone still doesn't power on, try using a different phone.\n6. Check the device: If the phone still doesn't power on, try checking the device to see if it's a hardware issue.\n7. Contact customer support: If the phone still doesn't power on, contact Northstar Customer Support for further assistance.",
+          "latency_ms": 3722.18,
+          "status": "success",
+          "accuracy": 1.0,
+          "precision": 0.1538,
+          "recall": 1.0,
+          "f1": 0.2667
+        },
+        {
+          "question": "Can I cancel Northstar Care Plus before the end of a billing period?",
+          "reference": "Yes, but the service remains active until the end of the period",
+          "answer": "I could not find that information in the knowledge base.",
+          "latency_ms": 2816.5,
+          "status": "success",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "summary": {
+        "provider": "gemini",
+        "successful_queries": 0,
+        "total_queries": 8,
+        "accuracy": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "average_latency_ms": 0.01
+      },
+      "results": [
+        {
+          "question": "How many days do I have to return a product?",
+          "reference": "30 days",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.02,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "question": "What is the cost of standard shipping?",
+          "reference": "$6",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.01,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "question": "How long does express shipping take?",
+          "reference": "1 to 2 business days",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.02,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "question": "How long is the laptop warranty?",
+          "reference": "12 months",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.01,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "question": "How do I reset a forgotten password?",
+          "reference": "Use Forgot Password on the sign-in page",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.01,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "question": "How much does Northstar Care Plus cost?",
+          "reference": "$9.99 per month",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.01,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "question": "What should I do if my phone will not power on?",
+          "reference": "Charge it for 30 minutes and hold the power button for 10 seconds",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.01,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "question": "Can I cancel Northstar Care Plus before the end of a billing period?",
+          "reference": "Yes, but the service remains active until the end of the period",
+          "answer": "ERROR: 503: GEMINI_API_KEY is not configured",
+          "latency_ms": 0.01,
+          "status": "error",
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      ],
+      "errors": [
+        "503: GEMINI_API_KEY is not configured"
+      ]
+    }
+  ]
+}

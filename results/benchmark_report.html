@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Three-Provider RAG Benchmark Report</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f7fb; color: #172033; }
+    main { max-width: 1180px; margin: auto; padding: 28px; }
+    h1 { margin-bottom: 4px; }
+    .note { color: #667085; margin-bottom: 24px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .card { background: white; border: 1px solid #dfe6ef; border-radius: 12px; padding: 16px; }
+    .card h2 { margin-top: 0; }
+    .metric { display: flex; justify-content: space-between; border-bottom: 1px solid #edf0f5; padding: 8px 0; }
+    .unavailable { background: #fff4df; border: 1px solid #efcc91; }
+    .graphs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+    .graph { background: white; border: 1px solid #dfe6ef; border-radius: 12px; padding: 12px; }
+    .graph img { width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Provider Comparison: Customer Support RAG</h1>
+    <p class="note">Measured on 8 benchmark questions using the same TF-IDF retrieval context.</p>
+    <section class="cards">
+      <article class="card">
+        <h2>Offline fallback</h2>
+        <div class="metric"><span>Accuracy</span><strong>90.62%</strong></div>
+        <div class="metric"><span>Precision</span><strong>39.47%</strong></div>
+        <div class="metric"><span>Recall</span><strong>90.62%</strong></div>
+        <div class="metric"><span>F1</span><strong>50.53%</strong></div>
+        <div class="metric"><span>Latency</span><strong>0.17 ms</strong></div>
+      </article>
+      <article class="card">
+        <h2>Ollama qwen2.5:0.5b</h2>
+        <div class="metric"><span>Accuracy</span><strong>81.25%</strong></div>
+        <div class="metric"><span>Precision</span><strong>22.97%</strong></div>
+        <div class="metric"><span>Recall</span><strong>81.25%</strong></div>
+        <div class="metric"><span>F1</span><strong>33.52%</strong></div>
+        <div class="metric"><span>Latency</span><strong>3018.25 ms</strong></div>
+      </article>
+      <article class="card unavailable">
+        <h2>Gemini 2.0 Flash</h2>
+        <div class="metric"><span>Status</span><strong>Not configured</strong></div>
+        <div class="metric"><span>Accuracy</span><strong>N/A</strong></div>
+        <div class="metric"><span>Precision</span><strong>N/A</strong></div>
+        <div class="metric"><span>Recall</span><strong>N/A</strong></div>
+        <div class="metric"><span>F1</span><strong>N/A</strong></div>
+      </article>
+    </section>
+    <section class="graphs">
+      <article class="graph"><img src="quality_metrics.png" alt="Quality metrics graph"></article>
+      <article class="graph"><img src="latency_comparison.png" alt="Latency comparison graph"></article>
+      <article class="graph" style="grid-column:1 / -1"><img src="per_question_accuracy.png" alt="Per-question accuracy graph"></article>
+    </section>
+  </main>
+</body>
+</html>
