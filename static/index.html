@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cost-Quality RAG Benchmark</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">GENERATIVE AI COURSE-END PROJECT</p>
+        <h1>Cost-Quality Trade-offs in Customer Support RAG</h1>
+      </div>
+      <button id="themeBtn" title="Toggle theme">◐</button>
+    </header>
+
+    <section class="grid">
+      <aside class="panel">
+        <h2>Configuration</h2>
+        <label>LLM provider
+          <select id="provider">
+            <option value="fallback">Local extraction (offline)</option>
+            <option value="gemini">Gemini API</option>
+            <option value="ollama">Local Ollama model</option>
+          </select>
+        </label>
+        <label>Temperature
+          <input id="temperature" type="range" min="0" max="1" step="0.1" value="0.2">
+          <span id="temperatureValue">0.2</span>
+        </label>
+
+        <h3>Knowledge base</h3>
+        <p id="status" class="muted">Loading...</p>
+        <form id="uploadForm">
+          <input id="file" type="file" accept=".txt,.md" required>
+          <button type="submit">Upload document</button>
+        </form>
+        <button id="benchmarkBtn" class="secondary">Run benchmark</button>
+      </aside>
+
+      <section class="chat panel">
+        <h2>Support assistant</h2>
+        <div id="messages" class="messages">
+          <article class="message bot">Ask a question about shipping, returns, warranty, accounts, or subscriptions.</article>
+        </div>
+        <form id="chatForm" class="composer">
+          <input id="question" placeholder="Ask a customer-support question..." autocomplete="off" required>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </section>
+
+    <section id="results" class="panel results" hidden>
+      <h2>Benchmark results</h2>
+      <div id="metrics" class="metrics"></div>
+      <div id="benchmarkOutput"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
